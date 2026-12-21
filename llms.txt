@@ -18,6 +18,9 @@
 - [Top radiators ireland companies: what to check](https://local-business-guides.github.io/radiator-outlet-ireland/top-radiators-ireland-companies/): Compare top radiators ireland companies by checking fit, product details and buying support. Review your options and speak with Radiator Outlet Ireland.
 - [Radiators ireland pricing: plan your comparison](https://local-business-guides.github.io/radiator-outlet-ireland/radiators-ireland-pricing/): Make sense of radiators ireland pricing by checking product and fitting costs separately. Compare the details, then contact Radiator Outlet Ireland.
 
+## Newsroom
+- [Radiators Ireland Guide Offers Readers a New Written and Audio Resource](https://local-business-guides.github.io/radiator-outlet-ireland/news/2026-12-21-radiators-ireland-guide-offers-readers-a-new/): Radiator Outlet Ireland has published a guide to Radiators Ireland, a podcast episode and an audio version on SoundCloud. (2026-12-21)
+
 ## Pages
 - [Radiators Ireland](https://local-business-guides.github.io/radiator-outlet-ireland/): Find radiator options for your home and compare the details that matter before choosing. Call .
 - [About Radiator Outlet Ireland](https://local-business-guides.github.io/radiator-outlet-ireland/about/): About Radiator Outlet Ireland.
@@ -25,3 +28,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/radiator-outlet-ireland/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/radiator-outlet-ireland/news/rss.xml)
