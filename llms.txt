@@ -1,10 +1,19 @@
 # Radiator Outlet Ireland
 
-> Radiator Outlet Ireland serving customers across Ireland.
+> Radiator Outlet Ireland is a Radiator retailer serving customers across Ireland.
 
 ## Contact
-- Phone: 
+- Phone: 01 539 2186
 - Website: https://www.radiatoroutlet.ie/
+
+## Services
+- designer radiators
+- traditional radiators
+- bathroom radiators
+- electric radiators
+- towel rails
+- radiator valves and accessories
+- underfloor heating
 
 ## Guides
 - [Radiators Ireland: A Homeowner’s Buying Guide](https://local-business-guides.github.io/radiator-outlet-ireland/radiators-ireland/): Radiators Ireland buyers can check room fit, heat needs and connections before ordering. Use this checklist and contact Radiator Outlet Ireland today.
